@@ -1,0 +1,13 @@
+:root{
+  --bg:#f4f6f9;
+  --card:#ffffff;
+  --accent:#007bff;
+  --success:#28a745;
+  --danger:#dc3545;
+  --muted:#6c757d;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Arial,Helvetica,sans-serif;background:var(--bg);color:#111}
+.wrap{max-width:1100px;margin:28px auto;padding:0 16px}
+h1,h2,h3{margin:8px 0}
+button{cursor:pointer}

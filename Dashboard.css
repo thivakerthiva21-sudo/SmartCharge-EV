@@ -1,0 +1,8 @@
+.dash-container {
+  padding: 30px;
+}
+
+.station-list {
+  display: flex;
+  flex-wrap: wrap;
+}

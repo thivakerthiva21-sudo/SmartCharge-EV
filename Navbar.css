@@ -1,0 +1,3 @@
+.navbar{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:linear-gradient(90deg,#0d6efd,#007bff);color:#fff;border-radius:0 0 6px 6px}
+.brand{font-weight:700}
+.nav-links a{margin-left:12px;color:#fff;text-decoration:none;padding:6px 8px;border-radius:6px}

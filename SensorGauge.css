@@ -1,0 +1,12 @@
+.gauge-box {
+  background: #111827;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  width: 150px;
+}
+
+.gauge-value {
+  font-size: 32px;
+  margin-top: 10px;
+}

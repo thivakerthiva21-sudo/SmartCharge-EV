@@ -1,0 +1,7 @@
+.navbar{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:linear-gradient(90deg,#0d6efd, #007bff);color:#fff}
+.navbar .brand{font-weight:700}
+.nav-links a{margin-left:12px;color:#fff;text-decoration:none;padding:6px 10px;border-radius:6px;background:rgba(255,255,255,0.08)}
+.container{padding:18px;background:transparent}
+.best-box{background:#e9fbe9;border-left:4px solid var(--success);padding:12px;margin-bottom:14px;border-radius:8px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media(max-width:880px){.grid{grid-template-columns:1fr}}
